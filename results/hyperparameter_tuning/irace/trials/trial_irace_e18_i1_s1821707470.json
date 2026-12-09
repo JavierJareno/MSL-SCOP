@@ -1,0 +1,248 @@
+{
+  "artifacts_path": "<project>/source_metamerics_NSGA/output/artifacts_irace_e18_i1_s1821707470.jsonl",
+  "best_observed_length": 10,
+  "best_observed_runtime": 0.6443305016,
+  "best_solution": [
+    55,
+    52,
+    79,
+    28,
+    10,
+    20,
+    7,
+    79,
+    2,
+    67,
+    21,
+    79,
+    56,
+    79,
+    86,
+    8,
+    26,
+    58
+  ],
+  "best_solution_length": 18,
+  "cluster": "1",
+  "command": [
+    "<conda>/envs/tfm/bin/python",
+    "<project>/source_metamerics_NSGA/main_optimizacion.py",
+    "1821707470",
+    "1",
+    "--job-id",
+    "irace_e18_i1_s1821707470",
+    "--population-size",
+    "100",
+    "--mutation-probability",
+    "0.172",
+    "--add-variable-probability",
+    "0.0492",
+    "--remove-variable-probability",
+    "0.0061",
+    "--crossover-probability",
+    "0.9433",
+    "--selection",
+    "best_solution",
+    "--max-evaluations",
+    "10000",
+    "--runs",
+    "3"
+  ],
+  "computing_time": 24528.667765140533,
+  "final_fitness": 1.0823907852172852,
+  "final_offspring_population_size": 100,
+  "final_population_size": 100,
+  "hypervolume": 2.1440705771000013,
+  "irace_cost": -2.1440705771000013,
+  "job_id": "irace_e18_i1_s1821707470",
+  "launcher_wall_time": 24533.055026054382,
+  "max_evaluations": 10000,
+  "metrics_csv_path": "<project>/source_metamerics_NSGA/tuning/irace/trials/trial_irace_e18_i1_s1821707470.csv",
+  "metrics_json_path": "<project>/source_metamerics_NSGA/tuning/irace/trials/trial_irace_e18_i1_s1821707470.json",
+  "n_artifact_events": 7736,
+  "n_reference_points": 76,
+  "n_solution_rows": 10000,
+  "params": {
+    "add_variable_probability": 0.0492,
+    "crossover_probability": 0.9433,
+    "mutation_probability": 0.172,
+    "population_size": 100,
+    "remove_variable_probability": 0.0061,
+    "selection": "best_solution"
+  },
+  "pareto_front": [
+    [
+      0.671340704,
+      43.0
+    ],
+    [
+      0.6917932034,
+      38.0
+    ],
+    [
+      0.718452692,
+      33.0
+    ],
+    [
+      0.7393012047,
+      29.0
+    ],
+    [
+      0.7827033997,
+      26.0
+    ]
+  ],
+  "reference_point": [
+    0.8,
+    50.0
+  ],
+  "results_path": "<project>/source_metamerics_NSGA/output/results_100_100_irace_e18_i1_s1821707470.data",
+  "returncode": 0,
+  "run_log": {
+    "algorithm": {
+      "evaluations": 10000,
+      "name": "NSGAII",
+      "total_computing_time": 24528.667765140533
+    },
+    "benchmarks": {
+      "bc_directory_exists": true,
+      "bench_route_exists": true,
+      "count": 6,
+      "names": [
+        "bezier01",
+        "mont64",
+        "rgbcmyk03",
+        "rgbcmykv2",
+        "routelookup",
+        "routelookup_benchmarks_networking"
+      ]
+    },
+    "configuration": {
+      "add_variable_probability": 0.0492,
+      "assambly_lines": false,
+      "cluster": "1",
+      "crossover_probability": 0.9433,
+      "dictionary_name": "dictionarys/llvm_dict_runtimes.data",
+      "dictionary_preloaded": false,
+      "job_id": "irace_e18_i1_s1821707470",
+      "lower_bound_n_variables": 10,
+      "max_evaluations": 10000,
+      "mutation_probability": 0.172,
+      "offspring_population_size": 100,
+      "population_size": 100,
+      "remove_variable_probability": 0.0061,
+      "runs": 3,
+      "seed": 1821707470,
+      "selection": "best_solution",
+      "solution_length": 300,
+      "upper_bound_n_variables": 100,
+      "verbose": true
+    },
+    "duration_seconds": 24528.68905888498,
+    "ended_at": "2026-05-26T16:07:30+02:00",
+    "exception": null,
+    "files": {
+      "artifacts_exists": true,
+      "artifacts_size_bytes": 9531779,
+      "probabilities_exists": false,
+      "results_exists": true,
+      "results_size_bytes": 524,
+      "solutions_exists": true,
+      "solutions_size_bytes": 2084233
+    },
+    "operator_names": {
+      "crossover": "IntegerLCSCrossover",
+      "mutation": "IntegerPolynomialVariableSizeMutation",
+      "selection": "best_solution"
+    },
+    "paths": {
+      "artifacts_path": "./output/artifacts_irace_e18_i1_s1821707470.jsonl",
+      "bc_directory": "clustered_benchmarks/clustering_benchmarks/1/bc/benchmarks_all/all.bc",
+      "bench_route": "./clustered_benchmarks/clustering_benchmarks/1",
+      "probabilities_path": "probabilities_irace_e18_i1_s1821707470.data",
+      "results_path": "./output/results_100_100_irace_e18_i1_s1821707470.data",
+      "run_log_path": "./output/runlog_100_100_irace_e18_i1_s1821707470.json",
+      "solutions_path": "./output/solutions_100_100_irace_e18_i1_s1821707470.data"
+    },
+    "problem": {
+      "artifact_counter": 3868,
+      "dictionary_size": 3868,
+      "epoch": 100,
+      "name": "Optimization LLVM Problem",
+      "onebyone": 5,
+      "phenotype": 100
+    },
+    "process": {
+      "argv": [
+        "<project>/source_metamerics_NSGA/main_optimizacion.py",
+        "1821707470",
+        "1",
+        "--job-id",
+        "irace_e18_i1_s1821707470",
+        "--population-size",
+        "100",
+        "--mutation-probability",
+        "0.172",
+        "--add-variable-probability",
+        "0.0492",
+        "--remove-variable-probability",
+        "0.0061",
+        "--crossover-probability",
+        "0.9433",
+        "--selection",
+        "best_solution",
+        "--max-evaluations",
+        "10000",
+        "--runs",
+        "3"
+      ],
+      "conda_default_env": "tfm",
+      "conda_prefix": "<conda>/envs/tfm",
+      "cpu_count": 32,
+      "cwd": "<project>/source_metamerics_NSGA",
+      "finished_wall_time": 1779804450.5271971,
+      "hostname": "<host>",
+      "pid": 645848,
+      "platform": "Linux-5.14.0-284.11.1.el9_2.x86_64-x86_64-with-glibc2.34",
+      "python_executable": "<conda>/envs/tfm/bin/python",
+      "python_version": "3.10.18 (main, Jun  5 2025, 13:14:17) [GCC 11.2.0]",
+      "started_wall_time": 1779779921.8381257
+    },
+    "results": {
+      "best_solution": [
+        55,
+        52,
+        79,
+        28,
+        10,
+        20,
+        7,
+        79,
+        2,
+        67,
+        21,
+        79,
+        56,
+        79,
+        86,
+        8,
+        26,
+        58
+      ],
+      "best_solution_length": 18,
+      "fitness": 1.0823907852172852,
+      "objectives": [
+        1.0823907852172852,
+        18
+      ]
+    },
+    "started_at": "2026-05-26T09:18:41+02:00",
+    "status": "ok"
+  },
+  "run_log_path": "<project>/source_metamerics_NSGA/output/runlog_100_100_irace_e18_i1_s1821707470.json",
+  "seed": 1821707470,
+  "solutions_path": "<project>/source_metamerics_NSGA/output/solutions_100_100_irace_e18_i1_s1821707470.data",
+  "status": "ok",
+  "stderr_path": "<project>/source_metamerics_NSGA/tuning/irace/trials/logs/irace_e18_i1_s1821707470.stderr.log",
+  "stdout_path": "<project>/source_metamerics_NSGA/tuning/irace/trials/logs/irace_e18_i1_s1821707470.stdout.log"
+}

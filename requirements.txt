@@ -1,0 +1,8 @@
+# Python 3.10 (the experiment code imports distutils, removed in Python 3.12)
+numpy
+pandas
+scipy
+matplotlib>=3.7
+seaborn>=0.12
+scikit-posthocs
+optuna   # only for the Bayesian hyperparameter search (tune_nsgaii_hyperparams.py bayes)

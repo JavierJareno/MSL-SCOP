@@ -1,0 +1,6 @@
+population_size "--population-size " c (25,50,75,100,150)
+mutation_probability "--mutation-probability " r (0.02,0.25)
+add_variable_probability "--add-variable-probability " r (0.00,0.08)
+remove_variable_probability "--remove-variable-probability " r (0.00,0.08)
+crossover_probability "--crossover-probability " r (0.70,1.00)
+selection "--selection " c ("binary_tournament","roulette_wheel","best_solution")

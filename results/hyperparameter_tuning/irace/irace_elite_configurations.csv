@@ -1,0 +1,5 @@
+".ID.","population_size","mutation_probability","add_variable_probability","remove_variable_probability","crossover_probability","selection",".PARENT.",".ALIVE.",".RANK.",".WEIGHT."
+15,"100",0.1257,0.0062,0.0341,0.8759,"binary_tournament",10,TRUE,13,0.4
+22,"50",0.065,0.0158,0.0237,0.8789,"roulette_wheel",2,TRUE,14,0.3
+2,"150",0.0808,0.0372,0.0069,0.9591,"roulette_wheel",NA,TRUE,15,0.2
+28,"150",0.0426,0.0373,0.0187,0.9856,"roulette_wheel",2,TRUE,16,0.1

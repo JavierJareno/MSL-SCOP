@@ -1,0 +1,15 @@
+
+Settings:
+	Algorithm: Genetic algorithm
+	Problem: optimizationLLVMproblem
+	Computing time: 62217.28477740288 seconds
+	Max evaluations: 10000
+	Population size: 50
+	Offspring population size: 50
+	Probability mutation: 0.2
+	Probability crossover: 0.97
+	Solution length: 10
+	Opt executed one by one: 7 times
+Results:
+	Best solution: [52, 16, 33, 39, 9, 28, 14, 25, 7, 58]
+	Fitness: 0.8169801235198975

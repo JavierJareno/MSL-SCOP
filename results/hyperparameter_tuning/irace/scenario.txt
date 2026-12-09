@@ -1,0 +1,7 @@
+parameterFile = "<project>/source_metamerics_NSGA/tuning/irace/parameters.txt"
+execDir = "<project>/source_metamerics_NSGA"
+targetRunner = "<project>/source_metamerics_NSGA/tuning/irace/target_runner.py"
+trainInstancesFile = "<project>/source_metamerics_NSGA/tuning/irace/instances.txt"
+logFile = "<project>/source_metamerics_NSGA/tuning/irace/irace.Rdata"
+maxExperiments = 300
+parallel = 15

@@ -1,0 +1,24 @@
+{
+  "best_params": {
+    "add_variable_probability": 0.022936169187762364,
+    "crossover_probability": 0.9312678155490808,
+    "mutation_probability": 0.13423784114008316,
+    "population_size": 150,
+    "remove_variable_probability": 0.07767068134702293,
+    "selection": "roulette_wheel"
+  },
+  "best_value": 9.028550387300001,
+  "n_trials": 20,
+  "reference_point": [
+    0.8,
+    50.0
+  ],
+  "run_dir": "<project>/source_metamerics_NSGA/tuning/bayes_20260518-163442",
+  "seeds": [
+    1
+  ],
+  "study_config": "<project>/source_metamerics_NSGA/tuning/bayes_20260518-163442/study_config.json",
+  "study_name": "nsgaii_pilot",
+  "trials_csv": "<project>/source_metamerics_NSGA/tuning/bayes_20260518-163442/trials.csv",
+  "trials_jsonl": "<project>/source_metamerics_NSGA/tuning/bayes_20260518-163442/trials.jsonl"
+}

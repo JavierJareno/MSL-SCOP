@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+
+# generated figures and reports
+outputs/
+
+# run outputs (distributed as a separate archive)
+experiments/**/output*/
+experiments/**/results/
+experiments/**/results_*/
+!experiments/eembc/remeasurement/results_source/
+!experiments/polybench/remeasurement/results_GA_Passes/
+experiments/**/dictionarys/
+experiments/**/probabilities_*.data
+experiments/**/new_dictionary_*.data
+experiments/**/*.jsonl
+
+# benchmark copies and build artifacts
+experiments/eembc/*/clustered_benchmarks/
+experiments/eembc/remeasurement/cluster/
+experiments/polybench/*/polybench*/
+*.o
+optimized_*.bc
+exec_*
+
+# irace / optuna working files
+experiments/eembc/mnsgaii/tuning/
+experiments/eembc/mnsgaii/tuning_bayes*/

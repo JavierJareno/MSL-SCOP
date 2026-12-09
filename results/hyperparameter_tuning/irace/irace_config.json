@@ -1,0 +1,44 @@
+{
+  "args": {
+    "cluster": "1",
+    "command": "irace",
+    "conda_env": "tfm",
+    "func": "<function command_irace at 0x7f2f468297e0>",
+    "max_evaluations": 10000,
+    "max_experiments": 300,
+    "output_dir": "tuning/irace",
+    "parallel": 15,
+    "reference_length": 50.0,
+    "reference_runtime": 0.8,
+    "runs": 3,
+    "timeout": null
+  },
+  "environment": {
+    "argv": [
+      "tune_nsgaii_hyperparams.py",
+      "irace",
+      "--cluster",
+      "1"
+    ],
+    "conda_default_env": "tfm",
+    "conda_prefix": "<conda>/envs/tfm",
+    "cpu_count": 32,
+    "cwd": "<project>/source_metamerics_NSGA",
+    "platform": "linux",
+    "python_executable": "<conda>/envs/tfm/bin/python",
+    "python_version": "3.10.18 (main, Jun  5 2025, 13:14:17) [GCC 11.2.0]",
+    "timestamp": "2026-05-22T11:59:02+02:00"
+  },
+  "files": {
+    "instances": "<project>/source_metamerics_NSGA/tuning/irace/instances.txt",
+    "parameters": "<project>/source_metamerics_NSGA/tuning/irace/parameters.txt",
+    "run_script": "<project>/source_metamerics_NSGA/tuning/irace/run_irace.sh",
+    "scenario": "<project>/source_metamerics_NSGA/tuning/irace/scenario.txt",
+    "target_runner": "<project>/source_metamerics_NSGA/tuning/irace/target_runner.py"
+  },
+  "reference_point": [
+    0.8,
+    50.0
+  ],
+  "trials_dir": "<project>/source_metamerics_NSGA/tuning/irace/trials"
+}

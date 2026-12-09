@@ -1,0 +1,264 @@
+{
+  "artifacts_path": "<project>/source_metamerics_NSGA/output/artifacts_bayes_20260518-163442_t0005_s1.jsonl",
+  "best_observed_length": 10,
+  "best_observed_runtime": 0.5679862499,
+  "best_solution": [
+    9,
+    7,
+    14,
+    33,
+    87,
+    7,
+    24,
+    34,
+    73,
+    69,
+    33,
+    80,
+    85,
+    52,
+    25,
+    53,
+    58,
+    33,
+    28,
+    83,
+    87,
+    39
+  ],
+  "best_solution_length": 22,
+  "cluster": "1",
+  "command": [
+    "<conda>/envs/tfm/bin/python",
+    "<project>/source_metamerics_NSGA/main_optimizacion.py",
+    "1",
+    "1",
+    "--job-id",
+    "bayes_20260518-163442_t0005_s1",
+    "--population-size",
+    "150",
+    "--mutation-probability",
+    "0.13423784114008316",
+    "--add-variable-probability",
+    "0.022936169187762364",
+    "--remove-variable-probability",
+    "0.07767068134702293",
+    "--crossover-probability",
+    "0.9312678155490808",
+    "--selection",
+    "roulette_wheel",
+    "--max-evaluations",
+    "10000",
+    "--runs",
+    "3"
+  ],
+  "computing_time": 45006.124908447266,
+  "final_fitness": 0.5748770236968994,
+  "final_offspring_population_size": 150,
+  "final_population_size": 150,
+  "hypervolume": 9.028550387300001,
+  "irace_cost": -9.028550387300001,
+  "job_id": "bayes_20260518-163442_t0005_s1",
+  "launcher_wall_time": 45011.30990815163,
+  "max_evaluations": 10000,
+  "metrics_csv_path": "<project>/source_metamerics_NSGA/tuning/bayes_20260518-163442/trials/trial_bayes_20260518-163442_t0005_s1.csv",
+  "metrics_json_path": "<project>/source_metamerics_NSGA/tuning/bayes_20260518-163442/trials/trial_bayes_20260518-163442_t0005_s1.json",
+  "n_artifact_events": 16242,
+  "n_reference_points": 952,
+  "n_solution_rows": 10050,
+  "params": {
+    "add_variable_probability": 0.022936169187762364,
+    "crossover_probability": 0.9312678155490808,
+    "mutation_probability": 0.13423784114008316,
+    "population_size": 150,
+    "remove_variable_probability": 0.07767068134702293,
+    "selection": "roulette_wheel"
+  },
+  "pareto_front": [
+    [
+      0.5679862499,
+      24.0
+    ],
+    [
+      0.5723676682,
+      23.0
+    ],
+    [
+      0.5748770237,
+      22.0
+    ],
+    [
+      0.5810725689,
+      20.0
+    ],
+    [
+      0.5831069946,
+      14.0
+    ],
+    [
+      0.5966339111,
+      11.0
+    ],
+    [
+      0.6058735847,
+      10.0
+    ]
+  ],
+  "reference_point": [
+    0.8,
+    50.0
+  ],
+  "results_path": "<project>/source_metamerics_NSGA/output/results_150_150_bayes_20260518-163442_t0005_s1.data",
+  "returncode": 0,
+  "run_log": {
+    "algorithm": {
+      "evaluations": 10050,
+      "name": "NSGAII",
+      "total_computing_time": 45006.124908447266
+    },
+    "benchmarks": {
+      "bc_directory_exists": true,
+      "bench_route_exists": true,
+      "count": 6,
+      "names": [
+        "bezier01",
+        "mont64",
+        "rgbcmyk03",
+        "rgbcmykv2",
+        "routelookup",
+        "routelookup_benchmarks_networking"
+      ]
+    },
+    "configuration": {
+      "add_variable_probability": 0.022936169187762364,
+      "assambly_lines": false,
+      "cluster": "1",
+      "crossover_probability": 0.9312678155490808,
+      "dictionary_name": "dictionarys/llvm_dict_runtimes.data",
+      "dictionary_preloaded": false,
+      "job_id": "bayes_20260518-163442_t0005_s1",
+      "lower_bound_n_variables": 10,
+      "max_evaluations": 10000,
+      "mutation_probability": 0.13423784114008316,
+      "offspring_population_size": 150,
+      "population_size": 150,
+      "remove_variable_probability": 0.07767068134702293,
+      "runs": 3,
+      "seed": 1,
+      "selection": "roulette_wheel",
+      "solution_length": 300,
+      "upper_bound_n_variables": 100,
+      "verbose": true
+    },
+    "duration_seconds": 45006.147921435535,
+    "ended_at": "2026-05-19T05:04:53+02:00",
+    "exception": null,
+    "files": {
+      "artifacts_exists": true,
+      "artifacts_size_bytes": 19255104,
+      "probabilities_exists": false,
+      "results_exists": true,
+      "results_size_bytes": 594,
+      "solutions_exists": true,
+      "solutions_size_bytes": 1467313
+    },
+    "operator_names": {
+      "crossover": "IntegerLCSCrossover",
+      "mutation": "IntegerPolynomialVariableSizeMutation",
+      "selection": "roulette_wheel"
+    },
+    "paths": {
+      "artifacts_path": "./output/artifacts_bayes_20260518-163442_t0005_s1.jsonl",
+      "bc_directory": "clustered_benchmarks/clustering_benchmarks/1/bc/benchmarks_all/all.bc",
+      "bench_route": "./clustered_benchmarks/clustering_benchmarks/1",
+      "probabilities_path": "probabilities_bayes_20260518-163442_t0005_s1.data",
+      "results_path": "./output/results_150_150_bayes_20260518-163442_t0005_s1.data",
+      "run_log_path": "./output/runlog_150_150_bayes_20260518-163442_t0005_s1.json",
+      "solutions_path": "./output/solutions_150_150_bayes_20260518-163442_t0005_s1.data"
+    },
+    "problem": {
+      "artifact_counter": 8121,
+      "dictionary_size": 8121,
+      "epoch": 67,
+      "name": "Optimization LLVM Problem",
+      "onebyone": 3,
+      "phenotype": 150
+    },
+    "process": {
+      "argv": [
+        "<project>/source_metamerics_NSGA/main_optimizacion.py",
+        "1",
+        "1",
+        "--job-id",
+        "bayes_20260518-163442_t0005_s1",
+        "--population-size",
+        "150",
+        "--mutation-probability",
+        "0.13423784114008316",
+        "--add-variable-probability",
+        "0.022936169187762364",
+        "--remove-variable-probability",
+        "0.07767068134702293",
+        "--crossover-probability",
+        "0.9312678155490808",
+        "--selection",
+        "roulette_wheel",
+        "--max-evaluations",
+        "10000",
+        "--runs",
+        "3"
+      ],
+      "conda_default_env": "tfm",
+      "conda_prefix": "<conda>/envs/tfm",
+      "cpu_count": 32,
+      "cwd": "<project>/source_metamerics_NSGA",
+      "finished_wall_time": 1779159893.3334146,
+      "hostname": "<host>",
+      "pid": 152944,
+      "platform": "Linux-5.14.0-284.11.1.el9_2.x86_64-x86_64-with-glibc2.34",
+      "python_executable": "<conda>/envs/tfm/bin/python",
+      "python_version": "3.10.18 (main, Jun  5 2025, 13:14:17) [GCC 11.2.0]",
+      "started_wall_time": 1779114887.1854887
+    },
+    "results": {
+      "best_solution": [
+        9,
+        7,
+        14,
+        33,
+        87,
+        7,
+        24,
+        34,
+        73,
+        69,
+        33,
+        80,
+        85,
+        52,
+        25,
+        53,
+        58,
+        33,
+        28,
+        83,
+        87,
+        39
+      ],
+      "best_solution_length": 22,
+      "fitness": 0.5748770236968994,
+      "objectives": [
+        0.5748770236968994,
+        22
+      ]
+    },
+    "started_at": "2026-05-18T16:34:47+02:00",
+    "status": "ok"
+  },
+  "run_log_path": "<project>/source_metamerics_NSGA/output/runlog_150_150_bayes_20260518-163442_t0005_s1.json",
+  "seed": 1,
+  "solutions_path": "<project>/source_metamerics_NSGA/output/solutions_150_150_bayes_20260518-163442_t0005_s1.data",
+  "status": "ok",
+  "stderr_path": "<project>/source_metamerics_NSGA/tuning/bayes_20260518-163442/trials/logs/bayes_20260518-163442_t0005_s1.stderr.log",
+  "stdout_path": "<project>/source_metamerics_NSGA/tuning/bayes_20260518-163442/trials/logs/bayes_20260518-163442_t0005_s1.stdout.log"
+}

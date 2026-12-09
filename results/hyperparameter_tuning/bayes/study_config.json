@@ -1,0 +1,74 @@
+{
+  "args": {
+    "cluster": "1",
+    "command": "bayes",
+    "func": "<function command_bayes at 0x7fb399735480>",
+    "max_evaluations": 10000,
+    "output_dir": null,
+    "parallel": 15,
+    "reference_length": 50.0,
+    "reference_runtime": 0.8,
+    "runs": 3,
+    "sampler_seed": 2026,
+    "seeds": "1",
+    "storage": null,
+    "study_name": "nsgaii_pilot",
+    "timeout": null,
+    "trials": 20
+  },
+  "environment": {
+    "argv": [
+      "tune_nsgaii_hyperparams.py",
+      "bayes",
+      "--cluster",
+      "1"
+    ],
+    "conda_default_env": "tfm",
+    "conda_prefix": "<conda>/envs/tfm",
+    "cpu_count": 32,
+    "cwd": "<project>/source_metamerics_NSGA",
+    "platform": "linux",
+    "python_executable": "<conda>/envs/tfm/bin/python",
+    "python_version": "3.10.18 (main, Jun  5 2025, 13:14:17) [GCC 11.2.0]",
+    "timestamp": "2026-05-18T16:34:42+02:00"
+  },
+  "reference_point": [
+    0.8,
+    50.0
+  ],
+  "run_dir": "<project>/source_metamerics_NSGA/tuning/bayes_20260518-163442",
+  "search_space": {
+    "add_variable_probability": [
+      0.0,
+      0.08
+    ],
+    "crossover_probability": [
+      0.7,
+      1.0
+    ],
+    "mutation_probability": [
+      0.02,
+      0.25
+    ],
+    "population_size": [
+      25,
+      50,
+      75,
+      100,
+      150
+    ],
+    "remove_variable_probability": [
+      0.0,
+      0.08
+    ],
+    "selection": [
+      "binary_tournament",
+      "roulette_wheel",
+      "best_solution"
+    ]
+  },
+  "seeds": [
+    1
+  ],
+  "trials_dir": "<project>/source_metamerics_NSGA/tuning/bayes_20260518-163442/trials"
+}
